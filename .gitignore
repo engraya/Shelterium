@@ -4,7 +4,6 @@
 /node_modules
 /.pnp
 .pnp.js
-.vscode
 # testing
 /coverage
 
@@ -27,7 +26,10 @@ yarn-error.log*
 
 # local env files
 .env*.local
-.env*
 
 # vercel
 .vercel
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
